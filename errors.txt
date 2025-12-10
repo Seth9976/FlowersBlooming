@@ -1,0 +1,15 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/tl/japanese/lang_subtitle.rpy", line 1: init statement expects a non-empty block.
+    init -3:
+            ^
+
+File "game/tl/japanese/lang_subtitle.rpy", line 8: invalid syntax
+    python:  
+           ^
+    
+
+Ren'Py Version: Ren'Py 7.4.8.1895
+Thu Dec 11 05:57:43 2025
